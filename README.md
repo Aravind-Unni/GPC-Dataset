@@ -3,8 +3,6 @@
 ## Overview
 This repository contains a dataset consisting of **820 geopolymer concrete (GPC) mixes**. The dataset includes data regarding the amount of materials and processing parameters gathered from various literature sources.
 
-The primary objective of this dataset is to study the relationship between different material compositions and processing conditions to **predict the compressive strength** of geopolymer concrete.
-
 ## Dataset Description
 
  The dataset comprises **13 input variables** which play a major role in the mechanical properties of the concrete.
